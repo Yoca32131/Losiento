@@ -1,0 +1,89 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f7faff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  min-height:100vh;
+}
+
+.container{
+  background:white;
+  padding:20px;
+  border-radius:16px;
+  width:100%;
+  max-width:420px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+/* Frase de arriba */
+.top-text{
+  font-size:1.4rem;
+  font-weight:bold;
+  margin-bottom:14px;
+}
+
+/* Imagen */
+.image-wrap{
+  width:100%;
+  max-height:320px;
+  overflow:hidden;
+  border-radius:12px;
+  margin-bottom:18px;
+}
+
+.image-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* Caja verde CUADRADA */
+.green-box{
+  width:150px;
+  height:150px;
+  margin:0 auto 20px;
+  background:linear-gradient(135deg, #d9ffd9, #b4ffb4);
+  border-radius:0px; /* cuadrado */
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  box-shadow:0 4px 12px rgba(0,150,50,0.18);
+}
+
+/* Botón verde CUADRADO */
+.green-btn{
+  background:#0d7020;
+  color:white;
+  border:none;
+  width:100px;
+  height:100px;
+  padding:0;
+  border-radius:0px;
+  font-size:1.2rem;
+  font-weight:bold;
+  cursor:pointer;
+  transition:transform .15s ease;
+}
+
+/* Botón rojo */
+.red-btn{
+  width:100%;
+  background:linear-gradient(135deg,#ff8a8a,#ff5959);
+  color:white;
+  padding:14px 18px;
+  border:none;
+  border-radius:10px;
+  font-size:1rem;
+  font-weight:bold;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(255,50,50,0.25);
+}
